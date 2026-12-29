@@ -1,7 +1,8 @@
 
-a=150
+a=160
 b=20
 c=120 
 print ("Momo -",a)
 print ("Tea - ",b)
 print ("Chowmein - ",c)
+
