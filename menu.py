@@ -6,6 +6,4 @@ print ("Momo -",a)
 print ("Tea - ",b)
 print ("Chowmein - ",c)
 
-a="Doom"
-print ("Who killed Thor : ",a)
 
